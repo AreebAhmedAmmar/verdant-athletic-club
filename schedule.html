@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Filter Verdant Athletic Club's weekly class schedule, explore our dark architectural gallery, and browse frequently asked questions.">
+  <title>Class Schedule, Gallery &amp; FAQ | Verdant Athletic Club</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- External Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Shared Semantic Header & Navigation -->
+  <header class="site-header">
+    <nav id="mainNavbar" class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 5l8 14L20 5"/>
+              <path d="M9 5l3 5.5L15 5"/>
+            </svg>
+          </span>
+          <span>
+            VERDANT
+            <span class="brand-sub">ATHLETIC CLUB</span>
+          </span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNavMenu" aria-controls="primaryNavMenu" aria-expanded="false" aria-label="Toggle navigation menu">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="primaryNavMenu">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Programs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="schedule.html">Schedule</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <div class="nav-actions">
+            <button id="themeToggle" type="button" aria-label="Switch color theme" title="Toggle Dark/Light Mode">
+              <i class="bi bi-sun-fill" aria-hidden="true"></i>
+            </button>
+            <a href="contact.html" class="btn btn-verdant btn-verdant-sm">
+              Book Trial <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-hero">
+      <div class="container">
+        <ol class="breadcrumb-custom">
+          <li><a href="index.html">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Schedule, Spaces &amp; FAQ</li>
+        </ol>
+        <span class="eyebrow-label">01 / Live Timetable &amp; Spaces</span>
+        <h1>Structured weekly rhythm across every studio zone.</h1>
+        <p>
+          Filter small-group training sessions by day or intensity, inspect our architectural club spaces in full-screen lightbox view, and read quick answers to member questions.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Weekly Class Timetable -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="row align-items-end g-3 mb-4">
+          <div class="col-lg-8">
+            <span class="eyebrow-label mb-2">Weekly Timetable</span>
+            <h2 class="display-6 mb-0">Filter Classes by Day &amp; Intensity</h2>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <span id="scheduleMatchCount" class="mono-text small text-muted-custom">10 sessions matched</span>
+          </div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="row g-3 align-items-center mb-4">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter schedule by day">
+              <button type="button" class="filter-btn day-filter-btn active" data-day="all">All Days</button>
+              <button type="button" class="filter-btn day-filter-btn" data-day="monday">Mon</button>
+              <button type="button" class="filter-btn day-filter-btn" data-day="tuesday">Tue</button>
+              <button type="button" class="filter-btn day-filter-btn" data-day="wednesday">Wed</button>
+              <button type="button" class="filter-btn day-filter-btn" data-day="thursday">Thu</button>
+              <button type="button" class="filter-btn day-filter-btn" data-day="friday">Fri</button>
+              <button type="button" class="filter-btn day-filter-btn" data-day="weekend">Sat–Sun</button>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <label for="intensityFilter" class="visually-hidden">Filter by intensity level</label>
+            <select id="intensityFilter" class="form-select verdant-select">
+              <option value="all">All Intensity Levels</option>
+              <option value="high">High Intensity</option>
+              <option value="moderate">Moderate / Strength</option>
+              <option value="restorative">Restorative / Mobility</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="verdant-table-wrap table-responsive">
+          <table class="table table-hover verdant-table align-middle">
+            <thead>
+              <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Time</th>
+                <th scope="col">Class Session</th>
+                <th scope="col">Coach</th>
+                <th scope="col">Zone</th>
+                <th scope="col">Intensity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="schedule-row" data-day="monday" data-intensity="moderate">
+                <td class="mono-text">Monday</td>
+                <td class="mono-text">06:30 – 07:30</td>
+                <td><strong>Barbell Foundations</strong></td>
+                <td>Zain Malik</td>
+                <td>Strength Sanctuary</td>
+                <td><span class="badge-verdant">Moderate</span></td>
+              </tr>
+              <tr class="schedule-row" data-day="monday" data-intensity="high">
+                <td class="mono-text">Monday</td>
+                <td class="mono-text">18:30 – 19:15</td>
+                <td><strong>Turf Engine HIIT</strong></td>
+                <td>Ayesha Qureshi</td>
+                <td>Metabolic Turf</td>
+                <td><span class="badge-high">High</span></td>
+              </tr>
+              <tr class="schedule-row" data-day="tuesday" data-intensity="restorative">
+                <td class="mono-text">Tuesday</td>
+                <td class="mono-text">08:00 – 08:50</td>
+                <td><strong>Spine &amp; Hip Mobility</strong></td>
+                <td>Hamza Tariq</td>
+                <td>Mobility Studio</td>
+                <td><span class="badge-neutral">Restorative</span></td>
+              </tr>
+              <tr class="schedule-row" data-day="tuesday" data-intensity="moderate">
+                <td class="mono-text">Tuesday</td>
+                <td class="mono-text">19:00 – 20:00</td>
+                <td><strong>Upper Hypertrophy Pod</strong></td>
+                <td>Zain Malik</td>
+                <td>Strength Sanctuary</td>
+                <td><span class="badge-verdant">Moderate</span></td>
+              </tr>
+              <tr class="schedule-row" data-day="wednesday" data-intensity="high">
+                <td class="mono-text">Wednesday</td>
+                <td class="mono-text">07:00 – 07:45</td>
+                <td><strong>Kettlebell Conditioning</strong></td>
+                <td>Ayesha Qureshi</td>
+                <td>Metabolic Turf</td>
+                <td><span class="badge-high">High</span></td>
+              </tr>
+              <tr class="schedule-row" data-day="wednesday" data-intensity="restorative">
+                <td class="mono-text">Wednesday</td>
+                <td class="mono-text">17:30 – 18:15</td>
+                <td><strong>Guided Contrast Thermal</strong></td>
+                <td>Hamza Tariq</td>
+                <td>Thermal Wing</td>
+                <td><span class="badge-neutral">Restorative</span></td>
+              </tr>
+              <tr class="schedule-row" data-day="thursday" data-intensity="moderate">
+                <td class="mono-text">Thursday</td>
+                <td class="mono-text">18:00 – 19:00</td>
+                <td><strong>Lower Strength Cycle</strong></td>
+                <td>Zain Malik</td>
+                <td>Strength Sanctuary</td>
+                <td><span class="badge-verdant">Moderate</span></td>
+              </tr>
+              <tr class="schedule-row" data-day="friday" data-intensity="high">
+                <td class="mono-text">Friday</td>
+                <td class="mono-text">19:00 – 19:45</td>
+                <td><strong>Friday Metabolic Circuit</strong></td>
+                <td>Ayesha Qureshi</td>
+                <td>Metabolic Turf</td>
+                <td><span class="badge-high">High</span></td>
+              </tr>
+              <tr class="schedule-row" data-day="weekend" data-intensity="moderate">
+                <td class="mono-text">Saturday</td>
+                <td class="mono-text">09:30 – 10:30</td>
+                <td><strong>Athletic Full-Body Pod</strong></td>
+                <td>Zain Malik</td>
+                <td>Strength Sanctuary</td>
+                <td><span class="badge-verdant">Moderate</span></td>
+              </tr>
+              <tr class="schedule-row" data-day="weekend" data-intensity="restorative">
+                <td class="mono-text">Sunday</td>
+                <td class="mono-text">10:30 – 11:20</td>
+                <td><strong>Sunday Reset &amp; Breathwork</strong></td>
+                <td>Hamza Tariq</td>
+                <td>Mobility Studio</td>
+                <td><span class="badge-neutral">Restorative</span></td>
+              </tr>
+              <tr id="scheduleEmptyRow" class="d-none">
+                <td colspan="6" class="text-center py-4 text-muted-custom">
+                  No sessions match this combination. Try selecting &ldquo;All Days&rdquo; or another intensity level.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Club Spaces Visual Gallery with Interactive Lightbox Modal -->
+    <section class="section-pad section-divider">
+      <div class="container">
+        <div class="row align-items-end mb-5 g-3">
+          <div class="col-lg-8">
+            <span class="eyebrow-label mb-2">02 / Architectural Spaces</span>
+            <h2 class="display-6 mb-2">Inside Verdant Islamabad</h2>
+            <p class="mb-0">Click any space below to expand it in our high-resolution lightbox viewer.</p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-4">
+            <article
+              class="gallery-tile"
+              role="button"
+              tabindex="0"
+              data-bs-toggle="modal"
+              data-bs-target="#lightboxModal"
+              data-img="images/hero-sanctuary.jpg"
+              data-title="The Strength Sanctuary"
+              data-zone="Floor 01 &bull; Main Pavilion"
+              data-desc="Eight calibrated competition lifting bays set on custom smoked-oak shock-absorbing platforms under acoustic concrete."
+            >
+              <img src="images/hero-sanctuary.jpg" alt="Strength Sanctuary interior with racks and recessed emerald lighting">
+              <div class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></div>
+              <div class="gallery-overlay">
+                <span>Floor 01</span>
+                <h3>The Strength Sanctuary</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <article
+              class="gallery-tile"
+              role="button"
+              tabindex="0"
+              data-bs-toggle="modal"
+              data-bs-target="#lightboxModal"
+              data-img="images/hero-conditioning.jpg"
+              data-title="Metabolic Conditioning Lane"
+              data-zone="Floor 01 &bull; East Wing"
+              data-desc="25-meter charcoal sprint turf lane outfitted with weighted prowler sleds, Concept2 ergometers, and slatted timber acoustics."
+            >
+              <img src="images/hero-conditioning.jpg" alt="Metabolic conditioning turf lane with sleds and rowing machines">
+              <div class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></div>
+              <div class="gallery-overlay">
+                <span>East Wing</span>
+                <h3>Metabolic Conditioning Lane</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <article
+              class="gallery-tile"
+              role="button"
+              tabindex="0"
+              data-bs-toggle="modal"
+              data-bs-target="#lightboxModal"
+              data-img="images/hero-recovery.jpg"
+              data-title="Contrast Thermal Wing"
+              data-zone="Lower Level &bull; Recovery"
+              data-desc="Temperature-controlled 8°C basalt cold plunge paired with a glass-fronted Finnish cedar infrared sauna."
+            >
+              <img src="images/hero-recovery.jpg" alt="Contrast thermal suite with basalt cold plunge and glass sauna">
+              <div class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></div>
+              <div class="gallery-overlay">
+                <span>Thermal Wing</span>
+                <h3>Contrast Recovery Suite</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <article
+              class="gallery-tile"
+              role="button"
+              tabindex="0"
+              data-bs-toggle="modal"
+              data-bs-target="#lightboxModal"
+              data-img="images/service-mobility.jpg"
+              data-title="Mobility &amp; Flow Studio"
+              data-zone="Floor 02 &bull; Quiet Studio"
+              data-desc="Natural cork flooring, dark walnut stall bars, and soft indirect wall washes designed for deep movement focus."
+            >
+              <img src="images/service-mobility.jpg" alt="Quiet mobility and yoga studio with cork mats and dark wood stall bars">
+              <div class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></div>
+              <div class="gallery-overlay">
+                <span>Floor 02</span>
+                <h3>Mobility &amp; Flow Studio</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <article
+              class="gallery-tile"
+              role="button"
+              tabindex="0"
+              data-bs-toggle="modal"
+              data-bs-target="#lightboxModal"
+              data-img="images/service-nutrition.jpg"
+              data-title="Botanical Nutrition Bar"
+              data-zone="Lobby &bull; Lounge"
+              data-desc="Cold-pressed green elixirs, high-protein recovery bowls, and espresso prepared to order after your session."
+            >
+              <img src="images/service-nutrition.jpg" alt="Dark marble nutrition lounge counter with cold-pressed green drinks">
+              <div class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></div>
+              <div class="gallery-overlay">
+                <span>Lobby Lounge</span>
+                <h3>Botanical Nutrition Bar</h3>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <article
+              class="gallery-tile"
+              role="button"
+              tabindex="0"
+              data-bs-toggle="modal"
+              data-bs-target="#lightboxModal"
+              data-img="images/about-architecture.jpg"
+              data-title="The F-7 Concrete Pavilion"
+              data-zone="Exterior &bull; Sector F-7/2"
+              data-desc="Board-formed concrete and floor-to-ceiling glazing framing lush indoor greenery beneath the Margalla hills."
+            >
+              <img src="images/about-architecture.jpg" alt="Architectural concrete and glass exterior pavilion of Verdant Athletic Club">
+              <div class="gallery-zoom-icon" aria-hidden="true"><i class="bi bi-arrows-fullscreen"></i></div>
+              <div class="gallery-overlay">
+                <span>Sector F-7/2</span>
+                <h3>The Concrete Pavilion</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions (Bootstrap 5 Accordion) -->
+    <section class="section-pad section-divider">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <span class="eyebrow-label mb-2">03 / Member FAQ</span>
+            <h2 class="display-6 mb-3">Common questions, clear answers.</h2>
+            <p class="mb-4">
+              Still wondering whether Verdant fits your training experience or schedule? Reach out directly to our concierge desk.
+            </p>
+            <a href="contact.html" class="btn btn-verdant-outline btn-verdant-sm">
+              Ask Concierge <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="accordion verdant-accordion" id="faqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="faqHeadingOne">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="true" aria-controls="faqCollapseOne">
+                    Do I need prior lifting experience to join Verdant?
+                  </button>
+                </h3>
+                <div id="faqCollapseOne" class="accordion-collapse collapse show" aria-labelledby="faqHeadingOne" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Not at all. Over 40% of our members started as complete beginners. Every new member receives an onboarding movement assessment and two guided floor orientations so you feel confident with every movement and piece of equipment.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="faqHeadingTwo">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
+                    What is included in the complimentary 1-day trial pass?
+                  </button>
+                </h3>
+                <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Your complimentary pass includes a private club tour, full access to the Strength Sanctuary and Mobility Studio, one small-group class of your choice, towel &amp; locker service, and a 20-minute goal consultation.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="faqHeadingThree">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseThree" aria-expanded="false" aria-controls="faqCollapseThree">
+                    Are there dedicated women-only coaching pods or private slots?
+                  </button>
+                </h3>
+                <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Yes. We offer dedicated female-coached Strength &amp; Conditioning pods led by Coach Ayesha and Coach Sana every weekday morning (09:30–12:00) in addition to mixed sessions and private 1-on-1 training rooms.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="faqHeadingFour">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFour" aria-expanded="false" aria-controls="faqCollapseFour">
+                    Can I freeze my membership while travelling?
+                  </button>
+                </h3>
+                <div id="faqCollapseFour" class="accordion-collapse collapse" aria-labelledby="faqHeadingFour" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Performance and Founders members can pause their membership for up to 45 days per calendar year at no charge with 48 hours&rsquo; notice through our concierge desk.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header" id="faqHeadingFive">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseFive" aria-expanded="false" aria-controls="faqCollapseFive">
+                    Is parking available at the Sector F-7/2 pavilion?
+                  </button>
+                </h3>
+                <div id="faqCollapseFive" class="accordion-collapse collapse" aria-labelledby="faqHeadingFive" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Yes — dedicated member parking with shaded bays and on-site security is located directly beside the main entrance off Street 8, Sector F-7/2.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bootstrap Lightbox Modal for Gallery -->
+  <div class="modal fade verdant-modal" id="lightboxModal" tabindex="-1" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span id="lightboxZone" class="eyebrow-label d-block">Club Space</span>
+            <h2 id="lightboxTitle" class="modal-title h4 mt-1">Space Title</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close lightbox"></button>
+        </div>
+        <div class="modal-body">
+          <img id="lightboxImage" src="images/hero-sanctuary.jpg" alt="Expanded club space preview" class="lightbox-img mb-3">
+          <p id="lightboxDesc" class="mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Semantic Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand mb-3" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 5l8 14L20 5"/>
+                <path d="M9 5l3 5.5L15 5"/>
+              </svg>
+            </span>
+            <span>
+              VERDANT
+              <span class="brand-sub">ATHLETIC CLUB</span>
+            </span>
+          </a>
+          <p class="small mb-3">
+            An architectural strength, conditioning, and recovery sanctuary designed for focused physical longevity in Islamabad.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="contact.html" class="social-link" aria-label="Verdant Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="contact.html" class="social-link" aria-label="Verdant YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="contact.html" class="social-link" aria-label="Verdant LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2 offset-lg-1">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Club</a></li>
+            <li><a href="services.html">Programs &amp; Plans</a></li>
+            <li><a href="schedule.html">Schedule &amp; FAQ</a></li>
+            <li><a href="contact.html">Contact &amp; Trial</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Club Hours</h3>
+          <ul class="footer-links">
+            <li class="text-muted-custom small">Mon–Fri: 05:30 – 23:00</li>
+            <li class="text-muted-custom small">Saturday: 07:00 – 22:00</li>
+            <li class="text-muted-custom small">Sunday: 08:00 – 20:00</li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h3 class="footer-heading">Visit Us</h3>
+          <ul class="footer-links">
+            <li class="text-muted-custom small"><i class="bi bi-geo-alt text-accent me-2"></i>Plot 14, Street 8, Sector F-7/2, Islamabad</li>
+            <li class="text-muted-custom small"><i class="bi bi-telephone text-accent me-2"></i>+92 51 844 2910</li>
+            <li class="text-muted-custom small"><i class="bi bi-envelope text-accent me-2"></i>concierge@verdantclub.pk</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <span>&copy; <span id="currentYear">2026</span> Verdant Athletic Club. All rights reserved.</span>
+        <span class="mono-text small">CS-181L Semester Project &bull; Air University Islamabad</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Floating Action Button -->
+  <button id="backToTop" type="button" aria-label="Scroll back to top" title="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle & External Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Verdant Athletic Club — Architectural strength, conditioning, and contrast recovery sanctuary in Islamabad.">
+  <title>Verdant Athletic Club | Architectural Performance &amp; Recovery</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- External Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Shared Semantic Header & Navigation -->
+  <header class="site-header">
+    <nav id="mainNavbar" class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 5l8 14L20 5"/>
+              <path d="M9 5l3 5.5L15 5"/>
+            </svg>
+          </span>
+          <span>
+            VERDANT
+            <span class="brand-sub">ATHLETIC CLUB</span>
+          </span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNavMenu" aria-controls="primaryNavMenu" aria-expanded="false" aria-label="Toggle navigation menu">
+          <i class="bi bi-list fs-4"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="primaryNavMenu">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Programs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="schedule.html">Schedule</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <div class="nav-actions">
+            <button id="themeToggle" type="button" aria-label="Switch color theme" title="Toggle Dark/Light Mode">
+              <i class="bi bi-sun-fill" aria-hidden="true"></i>
+            </button>
+            <a href="contact.html" class="btn btn-verdant btn-verdant-sm">
+              Book Trial <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section with Editorial Typography & Bootstrap 5 Carousel -->
+    <section id="homeHero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 animate-fade-up">
+            <div class="eyebrow-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="timeGreeting">Islamabad &bull; Open 05:30 – 23:00</span>
+            </div>
+
+            <h1 class="hero-title">
+              Precision Strength. <span class="text-accent">Restorative Calm.</span>
+            </h1>
+
+            <p class="hero-lead">
+              Verdant Athletic Club brings together calibrated strength architecture, coached metabolic conditioning, and contrast recovery suites inside an intentional dark-minimalist sanctuary in Sector F-7, Islamabad.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="services.html" class="btn btn-verdant">
+                Explore Programs <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="schedule.html" class="btn btn-verdant-outline">
+                View Weekly Schedule
+              </a>
+            </div>
+
+            <div class="hero-metrics">
+              <div>
+                <div class="metric-value">42K</div>
+                <div class="metric-label">Sq Ft Sanctuary</div>
+              </div>
+              <div>
+                <div class="metric-value">18+</div>
+                <div class="metric-label">Certified Coaches</div>
+              </div>
+              <div>
+                <div class="metric-value">36+</div>
+                <div class="metric-label">Weekly Sessions</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 animate-fade-up animate-delay-1">
+            <div class="hero-carousel-frame">
+              <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+                <div class="carousel-indicators">
+                  <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Strength Sanctuary slide"></button>
+                  <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Conditioning Turf slide"></button>
+                  <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Contrast Recovery Suite slide"></button>
+                </div>
+
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="images/hero-sanctuary.jpg" alt="Verdant Athletic Club obsidian strength sanctuary with smoked oak lifting platforms and emerald ceiling accents">
+                    <div class="carousel-scrim" aria-hidden="true"></div>
+                    <div class="carousel-caption">
+                      <span class="eyebrow-label mb-1">01 / Floor One</span>
+                      <h2>The Strength Sanctuary</h2>
+                      <p>Calibrated steel, smoked oak platforms, and acoustic serenity.</p>
+                    </div>
+                  </div>
+
+                  <div class="carousel-item">
+                    <img src="images/hero-conditioning.jpg" alt="Verdant conditioning studio with dark performance turf, push sleds, and ergometers">
+                    <div class="carousel-scrim" aria-hidden="true"></div>
+                    <div class="carousel-caption">
+                      <span class="eyebrow-label mb-1">02 / Turf Lab</span>
+                      <h2>Metabolic Conditioning Lane</h2>
+                      <p>25-meter sprint turf, competition ergs, and small-group coaching.</p>
+                    </div>
+                  </div>
+
+                  <div class="carousel-item">
+                    <img src="images/hero-recovery.jpg" alt="Verdant contrast recovery suite featuring dark basalt cold plunge and glass sauna">
+                    <div class="carousel-scrim" aria-hidden="true"></div>
+                    <div class="carousel-caption">
+                      <span class="eyebrow-label mb-1">03 / Thermal Wing</span>
+                      <h2>Contrast Recovery Suite</h2>
+                      <p>8&deg;C basalt cold plunge paired with Finnish cedar infrared heat.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous club space">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next club space">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Training Pillars (3 Cards) -->
+    <section class="section-pad section-divider">
+      <div class="container">
+        <div class="row align-items-end mb-5 g-3">
+          <div class="col-lg-7">
+            <span class="eyebrow-label mb-2">01 / Signature Pillars</span>
+            <h2 class="display-6 mb-0">Built for measurable progress, not crowded floors.</h2>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <a href="services.html" class="btn btn-verdant-outline btn-verdant-sm">
+              See All 6 Programs <i class="bi bi-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="verdant-card">
+              <div class="card-media-wrap">
+                <img src="images/service-strength.jpg" alt="Matte-black calibrated Olympic barbell plates on a dark oak lifting platform">
+                <span class="card-badge-float">Strength</span>
+              </div>
+              <div class="verdant-card-body">
+                <h3>Strength Architecture</h3>
+                <p>Progressive compound lifting blocks coached in small pods using calibrated barbells, velocity trackers, and custom periodization.</p>
+                <div class="card-meta-row">
+                  <span><i class="bi bi-clock me-1"></i>60 min</span>
+                  <a href="services.html">Explore <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="verdant-card">
+              <div class="card-media-wrap">
+                <img src="images/service-hiit.jpg" alt="Dark athletic conditioning studio with matte kettlebells and functional training rig">
+                <span class="card-badge-float">Conditioning</span>
+              </div>
+              <div class="verdant-card-body">
+                <h3>Metabolic HIIT Lab</h3>
+                <p>Structured aerobic and anaerobic intervals combining turf sleds, kettlebell complexes, and heart-rate zone pacing.</p>
+                <div class="card-meta-row">
+                  <span><i class="bi bi-clock me-1"></i>45 min</span>
+                  <a href="services.html">Explore <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-4">
+            <article class="verdant-card">
+              <div class="card-media-wrap">
+                <img src="images/service-recovery.jpg" alt="Dark slate contrast therapy suite with cold plunge tub and warm sauna doorway">
+                <span class="card-badge-float">Recovery</span>
+              </div>
+              <div class="verdant-card-body">
+                <h3>Contrast Recovery Suite</h3>
+                <p>Dedicated nervous-system restoration with guided cold immersion, infrared sauna cycles, and pneumatic compression lounges.</p>
+                <div class="card-meta-row">
+                  <span><i class="bi bi-clock me-1"></i>30–45 min</span>
+                  <a href="services.html">Explore <i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Club Philosophy & Interactive Tool Teasers -->
+    <section class="section-pad section-divider">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <div class="verdant-panel h-100 d-flex flex-column justify-content-between">
+              <div>
+                <span class="eyebrow-label mb-2">02 / Performance Diagnostics</span>
+                <h2 class="h2 mb-3">Know your baseline before your first session.</h2>
+                <p class="mb-4">
+                  Every member begins with a clear physiological baseline. Use our interactive BMI &amp; Training Zone Calculator to preview which Verdant track aligns best with your body composition and performance goals.
+                </p>
+              </div>
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-3 border-top border-secondary border-opacity-25">
+                <span class="mono-text text-muted-custom small">Instant Zone Readout</span>
+                <a href="services.html#bmiSection" class="btn btn-verdant btn-verdant-sm">
+                  Launch BMI Calculator <i class="bi bi-calculator ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="verdant-panel h-100 d-flex flex-column justify-content-between">
+              <div>
+                <span class="eyebrow-label mb-2">03 / Curated Timetables</span>
+                <h2 class="h2 mb-3">Small-group sessions capped at 12 athletes.</h2>
+                <p class="mb-4">
+                  No overcrowded studio floors or guesswork programming. Filter our weekly schedule by day or intensity level to reserve Strength, HIIT, or Mobility &amp; Flow blocks led by senior specialists.
+                </p>
+              </div>
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-3 border-top border-secondary border-opacity-25">
+                <span class="mono-text text-muted-custom small">Mon – Sun &bull; Live Filter</span>
+                <a href="schedule.html" class="btn btn-verdant-outline btn-verdant-sm">
+                  Browse Class Timetable <i class="bi bi-calendar3 ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Editorial CTA Callout -->
+    <section class="section-pad-sm">
+      <div class="container">
+        <div class="verdant-panel-accent">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="eyebrow-label mb-2">Complimentary Club Pass</span>
+              <h2 class="h2 mb-2">Experience the Verdant floor with a private guided tour.</h2>
+              <p class="mb-0">
+                Schedule a complimentary 1-day trial pass in Sector F-7, Islamabad — including a 20-minute movement screen with our coaching staff.
+              </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="contact.html" class="btn btn-verdant">
+                Claim Free Trial <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Semantic Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand mb-3" href="index.html">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 5l8 14L20 5"/>
+                <path d="M9 5l3 5.5L15 5"/>
+              </svg>
+            </span>
+            <span>
+              VERDANT
+              <span class="brand-sub">ATHLETIC CLUB</span>
+            </span>
+          </a>
+          <p class="small mb-3">
+            An architectural strength, conditioning, and recovery sanctuary designed for focused physical longevity in Islamabad.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="contact.html" class="social-link" aria-label="Verdant Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="contact.html" class="social-link" aria-label="Verdant YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="contact.html" class="social-link" aria-label="Verdant LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2 offset-lg-1">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Club</a></li>
+            <li><a href="services.html">Programs &amp; Plans</a></li>
+            <li><a href="schedule.html">Schedule &amp; FAQ</a></li>
+            <li><a href="contact.html">Contact &amp; Trial</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Club Hours</h3>
+          <ul class="footer-links">
+            <li class="text-muted-custom small">Mon–Fri: 05:30 – 23:00</li>
+            <li class="text-muted-custom small">Saturday: 07:00 – 22:00</li>
+            <li class="text-muted-custom small">Sunday: 08:00 – 20:00</li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-3">
+          <h3 class="footer-heading">Visit Us</h3>
+          <ul class="footer-links">
+            <li class="text-muted-custom small"><i class="bi bi-geo-alt text-accent me-2"></i>Plot 14, Street 8, Sector F-7/2, Islamabad</li>
+            <li class="text-muted-custom small"><i class="bi bi-telephone text-accent me-2"></i>+92 51 844 2910</li>
+            <li class="text-muted-custom small"><i class="bi bi-envelope text-accent me-2"></i>concierge@verdantclub.pk</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <span>&copy; <span id="currentYear">2026</span> Verdant Athletic Club. All rights reserved.</span>
+        <span class="mono-text small">CS-181L Semester Project &bull; Air University Islamabad</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-Top Floating Action Button -->
+  <button id="backToTop" type="button" aria-label="Scroll back to top" title="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle & External Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
